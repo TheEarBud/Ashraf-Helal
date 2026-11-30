@@ -1,0 +1,1062 @@
+# PROJECT: Build a Premium Educational Platform for Ashraf Helal – English Teacher
+
+You are a senior UI/UX designer, frontend architect, and full-stack web developer. Your task is to design and develop a complete, premium, modern, responsive educational website for an Egyptian English teacher named **Ashraf Helal (الأستاذ أشرف هلال)**.
+
+I am providing screenshots and a reference website:
+
+https://mrredaelfarouk.com/
+
+Use this website as the primary structural and visual inspiration.
+
+IMPORTANT: I do not want a generic educational template, an ordinary tutoring landing page, or a simple one-page portfolio. I want a polished educational platform that recreates the reference website's overall structure, section sequence, visual density, hierarchy, and browsing experience while developing a completely original identity for Ashraf Helal.
+
+The finished product should feel like a professional educational brand that Egyptian secondary-school students would trust and enjoy using.
+
+---
+
+# 1. GENERAL VISION AND REQUIREMENTS
+
+Build a complete educational website with:
+
+- A premium, recognizable teacher brand.
+- An elegant and highly polished homepage.
+- A persistent navigation bar.
+- A promotional hero banner.
+- Grade-specific educational sections.
+- A student achievements gallery.
+- A platform features section.
+- Course and subscription packages.
+- A books and educational materials catalogue.
+- A professional About the Teacher section.
+- A detailed footer.
+- Dedicated login and registration interfaces.
+- Additional navigation pages for courses, books, top students, and other platform resources.
+
+The website must be:
+
+- Arabic-first.
+- Fully RTL (Right to Left).
+- Designed specifically for the Egyptian educational market.
+- Responsive across desktops, laptops, tablets, and mobile devices.
+- Visually consistent throughout all sections.
+- Animated elegantly using scroll-based animations and smooth transitions.
+- Structured so that content can easily be updated later.
+
+Use natural Egyptian Arabic where appropriate. English should appear naturally in educational content, examples, grammar topics, and course materials.
+
+Do not translate the entire interface into English. The website's main interface should remain Arabic.
+
+# 2. BRAND IDENTITY AND COLOR SYSTEM
+
+Create a distinctive visual identity for Ashraf Helal.
+
+I want the overall visual feeling of the reference website, but a different and more recognizable color palette.
+
+Recommended colors:
+
+Primary Midnight Navy: #14243A
+Secondary Royal Blue: #315F91
+Accent Champagne Gold: #E6AE46
+Light Cream: #F5F0E6
+Main Background: #FCFBF8
+White: #FFFFFF
+Main Text: #171C27
+Secondary Text: #7C8290
+Borders: #E5DFD3
+
+Dark sections should use Midnight Navy, with gold and white typography.
+
+Light sections should use cream or off-white backgrounds, with navy headings and blue or gold accents.
+
+Use gradients carefully. A subtle blue-to-navy gradient is appropriate for the hero and promotional banners.
+
+Avoid excessive gradients, excessive shadows, unnecessary glassmorphism, and random colors.
+
+The visual identity should feel:
+
+- Premium.
+- Academic.
+- Trustworthy.
+- Modern.
+- Ambitious.
+- Youth-friendly without looking childish.
+
+Typography:
+
+Use Cairo or Tajawal for Arabic headings and body text.
+
+Use Inter or Poppins for English words and educational examples.
+
+Headings should have strong visual hierarchy, with important words highlighted using gold or royal blue.
+
+Create an original typographic logo:
+
+**ASHRAF HELAL**
+الأستاذ أشرف هلال
+English Language Instructor
+
+A simple AH monogram can accompany the logo.
+
+Do not copy the reference teacher's logo, artwork, or photographs.
+
+# 3. NAVIGATION BAR
+
+Create a beautiful, horizontal navigation bar at the top.
+
+It should resemble the reference website.
+
+Layout:
+
+RIGHT:
+- AH logo.
+- الأستاذ أشرف هلال.
+- مدرس اللغة الإنجليزية.
+
+CENTER:
+- الرئيسية
+- الصفوف الدراسية
+- الكورسات
+- الكتب
+- أوائل الطلاب
+- نبذة عن الأستاذ
+- منافذ البيع
+
+LEFT:
+- Theme toggle button.
+- إنشاء حساب (filled primary button).
+- تسجيل الدخول (outlined button).
+
+Requirements:
+
+- Sticky navigation.
+- Elegant white/off-white background.
+- Thin gold bottom border.
+- Small, subtle shadow.
+- Smooth transition when scrolling.
+- Active navigation indicator.
+- Hover effects for links.
+- Fully functional mobile navigation menu.
+- Mobile menu should open and close smoothly.
+
+The theme toggle should actually work, changing between the light and dark themes.
+
+Remember that RTL alignment must be correct, including button ordering and navigation spacing.
+
+# 4. HOMEPAGE HERO BANNER
+
+This is one of the most important sections.
+
+Create a large, visually striking promotional banner immediately below the navigation.
+
+Reference the promotional banner shown in the screenshots.
+
+Design direction:
+
+- Full-width panoramic banner.
+- Approximately 300–360px tall on desktop.
+- Midnight navy and royal-blue background.
+- Subtle gold decorations.
+- Educational visual elements such as English letters, vocabulary words, grammar symbols, and classroom-inspired textures.
+- The teacher's actual professional photograph should occupy the right side.
+- Large, expressive typography should occupy the left side.
+
+Use the real teacher photography if supplied. Do not invent or generate a photograph pretending to be the real Ashraf Helal.
+
+Potential headline:
+
+"مع مستر أشرف هلال... الإنجليزي هيبقى أسهل!"
+
+Supporting line:
+
+"افهم، اتدرب، وطور مستواك خطوة بخطوة."
+
+CTA buttons:
+
+- ابدأ رحلتك الآن
+- استكشف الكورسات
+
+Add a small elegant brand signature:
+
+الأستاذ أشرف هلال | English Teacher
+
+The hero should have a cinematic feel without being overloaded.
+
+Animations:
+
+- Smooth fade-in of the main headline.
+- Slight horizontal entrance of the teacher photograph.
+- Subtle movement in the background decorative elements.
+- A slow, very subtle background zoom.
+- Staggered appearance of the CTA buttons.
+
+Make sure the banner is visually impressive at 1920px, 1440px, and 1366px desktop widths.
+
+On mobile, reorganize the layout vertically rather than simply shrinking the desktop banner.
+
+# 5. SECTION: الصفوف الدراسية
+
+Follow the same structure as the reference website's grade-selection section.
+
+Section heading:
+
+"الصفوف الدراسية"
+
+Subtitle:
+
+"اختار صفك وابدأ رحلتك في تعلم اللغة الإنجليزية"
+
+Create four elegant grade-selection cards.
+
+Suggested categories:
+
+01 — الصف الأول الثانوي
+
+02 — الصف الثاني الثانوي
+
+03 — الصف الثالث الثانوي
+
+04 — التأسيس وتقوية اللغة الإنجليزية
+
+Make these categories configurable so they can be adjusted to Ashraf's actual curriculum and teaching offerings.
+
+Card design:
+
+- White or cream background.
+- Thin elegant border.
+- Rounded corners.
+- Large circular number indicator.
+- Bold Arabic grade title.
+- Subtle hover elevation.
+- Gold or blue accent.
+- Small arrow icon.
+
+On hover:
+
+- Card moves slightly upwards.
+- Border color transitions to royal blue.
+- Number indicator receives a subtle glow.
+- Arrow moves slightly.
+
+On click:
+
+- Activate the selected grade.
+- Navigate or smoothly scroll to the corresponding course/package content.
+- Ensure the selected grade filter is reflected in relevant sections.
+
+Desktop layout: four cards in a centered horizontal grid.
+
+Tablet: two columns.
+
+Mobile: one or two columns depending on available width.
+
+Keep the cards relatively compact, similar to the reference.
+
+# 6. PROMOTIONAL CTA SECTION
+
+Immediately following the grade-selection section, create a full-width promotional band.
+
+Background: deep navy or blue-to-navy gradient.
+
+Headline:
+
+"جاهز تبدأ رحلتك مع اللغة الإنجليزية؟"
+
+Subtitle:
+
+"ابدأ دلوقتي وخلي هدفك تتكلم وتفهم وتتفوق بثقة."
+
+Buttons:
+
+- إنشاء حساب مجاني
+- تسجيل الدخول
+
+Use a subtle background pattern with English letters or educational symbols.
+
+Animations:
+
+- Fade and slide upward as the section enters the viewport.
+- Button hover transitions.
+- Subtle floating decorative elements.
+
+# 7. SECTION: أوائل الطلاب والإنجازات
+
+This section is extremely important for social proof.
+
+Recreate the student-achievement gallery shown in the reference screenshots.
+
+Heading:
+
+"أوائل الطلاب"
+
+Subtitle:
+
+"نفخر بإنجازات طلابنا ونسعى معًا لتحقيق المزيد"
+
+Add a small badge:
+
+"STUDENT ACHIEVEMENTS"
+
+Create an elegant grid of achievement cards.
+
+Each card should include:
+
+- Student photograph.
+- Student name.
+- Grade.
+- Verified achievement or exam result.
+- Optional achievement description.
+
+Design:
+
+- Three cards per row on desktop.
+- Two cards per row on tablets.
+- One card per row on mobile.
+- Large rectangular cover photograph.
+- Dark navy image overlay.
+- Student name displayed elegantly.
+- Achievement information underneath.
+- Subtle gold badges.
+
+Hover effects:
+
+- Image scale of approximately 1.03.
+- Gentle card elevation.
+- Smooth shadow transition.
+- Gold accent appearing around the achievement badge.
+
+IMPORTANT:
+
+Do not invent real student names, grades, scores, rankings, testimonials, or success statistics.
+
+Create a reusable student-achievement data structure and use genuine information and photographs when supplied.
+
+Until actual data is available, show a polished empty-state design rather than fabricated achievements.
+
+The layout must be capable of displaying 3, 6, 9, or more student cards.
+
+# 8. SECTION: مميزات المنصة
+
+Follow the reference website's numbered feature-card design.
+
+Heading:
+
+"مميزات المنصة"
+
+Subtitle:
+
+"كل اللي تحتاجه علشان تتعلم الإنجليزي بأسلوب حديث ومنظم"
+
+Create five feature cards.
+
+01 — محتوى تعليمي متكامل
+
+Description:
+"محتوى منظم يساعدك تفهم موضوعات المنهج وتراجعها خطوة بخطوة."
+
+02 — شرح مبسط وواضح
+
+Description:
+"تبسيط القواعد والمفردات والمهارات اللغوية بطريقة سهلة ومنظمة."
+
+03 — تدريب وتطبيق مستمر
+
+Description:
+"تدريبات وأسئلة متنوعة تساعدك على تطبيق اللي اتعلمته."
+
+04 — سهولة الوصول
+
+Description:
+"واجهة سهلة الاستخدام تقدر تتصفحها من الموبايل أو الكمبيوتر."
+
+05 — تنظيم رحلة التعلم
+
+Description:
+"تنظيم الكورسات والمحتوى التعليمي بطريقة تساعدك تتابع دراستك."
+
+Use actual implemented features only when presenting them as operational platform capabilities.
+
+Card layout should follow the reference:
+
+- Four cards across the first desktop row.
+- Fifth card aligned to the right in the next row.
+- Elegant cream cards.
+- Small rounded square number badges.
+- Bold headings.
+- Muted paragraph text.
+- Thin borders.
+- Consistent card heights.
+
+Each card should have a subtle hover animation.
+
+Icons may be included, but keep them minimal.
+
+# 9. SECTION: الباقات المتاحة
+
+This section should have a visually strong dark background.
+
+Use Midnight Navy or a sophisticated deep-blue gradient.
+
+Heading:
+
+"الباقات المتاحة"
+
+Highlight the word "المتاحة" using champagne gold.
+
+Subtitle:
+
+"اختار صفك وشوف الباقات المناسبة ليك"
+
+Add four interactive grade filters matching the grade-selection section.
+
+Suggested filters:
+
+- الصف الثالث الثانوي
+- الصف الثاني الثانوي
+- الصف الأول الثانوي
+- التأسيس وتقوية اللغة
+
+The active filter should have a gold background with dark text.
+
+Inactive filters should have transparent backgrounds with subtle borders and white text.
+
+Underneath, display package cards dynamically according to the selected grade.
+
+Each package card should support:
+
+- Package title.
+- Package cover or thumbnail.
+- Description.
+- Included lessons.
+- Included materials.
+- Access duration, when applicable.
+- Price in EGP, when supplied.
+- Purchase/enrollment button.
+
+Design the cards to be premium, not generic pricing tables.
+
+Use a white or very light cream card background with navy text and gold details.
+
+Add a subtle hover elevation.
+
+Make the grade filters functional.
+
+When a student selects another grade, the visible packages should update without requiring a page reload.
+
+If a grade has no packages, show a professionally designed empty-state message:
+
+"لا توجد باقات متاحة لهذا الصف حاليًا."
+
+Do not invent package prices, access durations, or benefits.
+
+# 10. SECTION: الكتب المتاحة
+
+Recreate the book catalogue section shown in the supplied screenshots.
+
+Heading:
+
+"الكتب المتاحة"
+
+Subtitle:
+
+"المذكرات والكتب التعليمية لمساعدتك في رحلتك مع الإنجليزي"
+
+Background: Light Cream.
+
+Add the same four grade filters used elsewhere.
+
+Create visually appealing book cards.
+
+Each card should include:
+
+- Book cover image.
+- Book title.
+- Relevant grade.
+- Brief description.
+- Price in EGP when supplied.
+- Availability status.
+- Order/details button.
+
+Card design should follow the reference's nested-card aesthetic:
+
+- Large outer white card.
+- Inner bordered card.
+- Rounded corners.
+- Book cover occupying approximately 60% of the inner card's visual area.
+- Title below the cover.
+- Price highlighted in royal blue or gold.
+- A small cart icon in a bordered rounded-square button.
+
+Add:
+
+- Smooth image hover effects.
+- Book filtering by grade.
+- Responsive grid.
+- Loading skeletons.
+- Empty state when no books exist.
+
+The order button should open a book-details or order modal.
+
+The modal should support:
+
+- Book name.
+- Customer name.
+- Mobile number.
+- Quantity.
+- Delivery information.
+- Optional notes.
+
+Validate input before submission.
+
+Do not display a fake successful order or payment. Connect submission to an actual configured backend or show a clear indication that ordering is not yet enabled.
+
+Do not invent shipping charges or availability.
+
+# 11. SECTION: نبذة عن الأستاذ
+
+This section should be visually similar to the profile section shown in the first and last screenshots.
+
+Create a spacious two-column layout.
+
+LEFT:
+
+A large, professionally displayed photograph of Ashraf Helal.
+
+RIGHT:
+
+Small accent label:
+
+"نبذة عن المنصة"
+
+Large heading:
+
+"الأستاذ أشرف هلال"
+
+Subtitle:
+
+"مدرس اللغة الإنجليزية"
+
+Include a professionally written biography explaining:
+
+- Who the teacher is.
+- His teaching philosophy.
+- His approach to explaining English.
+- His educational experience.
+- His approach to helping students understand English.
+- His academic focus.
+
+IMPORTANT: The actual biography, qualifications, years of experience, and accomplishments must be editable and supplied by the teacher. Do not manufacture credentials or years of experience.
+
+Below the biography, add two statistics blocks:
+
+- Years of experience.
+- Number of students taught.
+
+Keep these statistics hidden until real values are provided.
+
+Use large gold or blue numbers with smaller descriptive text.
+
+Add two CTA buttons:
+
+- إنشاء حساب
+- تسجيل الدخول
+
+Design should be spacious, sophisticated, and visually balanced.
+
+On desktop, photograph on the left and text on the right.
+
+On mobile, place photograph above the biography.
+
+# 12. FOOTER
+
+Recreate the dark, multi-column footer from the reference website.
+
+Background: Deep Midnight Navy.
+
+Use white text, gold accents, and muted gray descriptions.
+
+Four columns:
+
+COLUMN 1 — BRAND
+
+AH logo.
+
+الأستاذ أشرف هلال
+
+مدرس اللغة الإنجليزية
+
+A short description of the educational platform.
+
+COLUMN 2 — روابط سريعة
+
+- الرئيسية
+- الكورسات
+- الكتب
+- أوائل الطلاب
+- نبذة عن الأستاذ
+
+COLUMN 3 — حسابي
+
+- تسجيل الدخول
+- إنشاء حساب
+- ملفي الشخصي
+- كورساتي
+
+Only link to functional destinations.
+
+COLUMN 4 — تابعنا
+
+Social media icons:
+
+- Facebook
+- Instagram
+- TikTok
+- YouTube
+- WhatsApp
+
+Use actual configurable social URLs.
+
+Below the columns:
+
+- Thin divider.
+- Copyright notice.
+- Dynamic current year.
+- Small brand signature.
+
+Example:
+
+"جميع الحقوق محفوظة © [Current Year] - منصة الأستاذ أشرف هلال"
+
+Add smooth hover transitions to all footer links and social icons.
+
+# 13. ADDITIONAL PAGES AND NAVIGATION
+
+Do not make the entire website a collection of decorative sections with nonfunctional buttons.
+
+Create the following pages or functional views:
+
+1. Homepage (/)
+
+2. Courses (/courses)
+
+Display courses categorized by grade, with course cards, lesson counts when supplied, descriptions, and course details.
+
+3. Books (/books)
+
+Display all educational books with working filters and search.
+
+4. Top Students (/top-students)
+
+A dedicated achievement gallery.
+
+5. About (/about)
+
+A detailed teacher profile.
+
+6. Sales Locations (/outlets)
+
+A directory of physical book distribution points, if Ashraf provides them.
+
+7. Login (/login)
+
+A premium login interface consistent with the branding.
+
+8. Registration (/register)
+
+A registration interface matching the login design.
+
+9. Student Dashboard (/dashboard)
+
+A basic student dashboard layout containing:
+
+- Welcome message.
+- Enrolled courses.
+- Recently accessed lessons.
+- Learning progress.
+- Account information.
+
+Use real backend data if authentication is configured.
+
+Otherwise, clearly treat the dashboard as a front-end preview, not a functioning account system.
+
+# 14. LOGIN AND REGISTRATION INTERFACE
+
+Design a professional login page.
+
+Use a two-column layout on desktop.
+
+LEFT:
+A visually appealing educational illustration or English-learning promotional graphic.
+
+RIGHT:
+A clean login form.
+
+Login fields:
+
+- Mobile number or email.
+- Password.
+- Remember me.
+- Forgot password.
+- Login button.
+- Link to registration.
+
+Registration fields:
+
+- Full name.
+- Mobile number.
+- Email, if required.
+- Password.
+- Confirm password.
+- Grade selection.
+
+Use clean validation messages and polished input states.
+
+Do not claim that accounts have been created or authenticated unless a real authentication provider is connected.
+
+Keep authentication integration configurable.
+
+# 15. ANIMATIONS AND INTERACTIONS
+
+This is a major requirement.
+
+I want the website to feel smooth, refined, and premium.
+
+Use Framer Motion or Motion for animations.
+
+Implement:
+
+A. Scroll animations
+
+- Fade-in when sections enter the viewport.
+- Slide-up text entrances.
+- Staggered card appearances.
+- Gentle image reveals.
+- Smooth transitions between sections.
+
+B. Hover animations
+
+- Cards rise slightly.
+- Images scale subtly.
+- Buttons change background smoothly.
+- Icons move slightly.
+- Borders transition to the accent color.
+
+C. Hero animations
+
+- Staggered headline entrance.
+- Smooth image entrance.
+- Subtle parallax-inspired background movement.
+- Gentle background effects.
+
+D. Navigation
+
+- Smooth scrolling.
+- Active section indicator.
+- Sticky header transition.
+- Smooth mobile menu.
+
+E. Loading
+
+- Elegant skeleton loaders.
+- Smooth content appearance.
+- No abrupt layout shifts.
+
+Animation guidelines:
+
+- Keep most transitions between 250ms and 700ms.
+- Avoid excessive bounce.
+- Avoid aggressive zooming.
+- Avoid animations that make reading difficult.
+- Use staggered animation delays.
+- Respect the prefers-reduced-motion accessibility setting.
+
+Use Intersection Observer where appropriate.
+
+The goal is an elegant website, not a website where every single element is constantly moving.
+
+# 16. FUNCTIONALITY
+
+All essential UI components must actually work.
+
+Implement:
+
+- Working navigation links.
+- Working grade filters.
+- Working course filters.
+- Working book filters.
+- Working theme toggle.
+- Working mobile menu.
+- Working modal dialogs.
+- Form validation.
+- Smooth anchor scrolling.
+- Back-to-top button.
+- Search functionality for books and courses.
+- Responsive cards and grids.
+- Consistent loading and empty states.
+
+Use centralized data rather than hardcoding separate content in every component.
+
+For example, store the teacher profile, grades, achievements, features, packages, books, and social links in dedicated data/configuration files.
+
+This should make it possible to update all website content without rebuilding its design.
+
+# 17. TECHNICAL STACK
+
+Preferred stack:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Framer Motion.
+- Lucide React.
+- React Router.
+
+Use reusable components.
+
+Suggested folder structure:
+
+src/
+  assets/
+  components/
+    Navbar.tsx
+    Footer.tsx
+    Hero.tsx
+    GradeCard.tsx
+    GradeSection.tsx
+    StudentCard.tsx
+    AchievementsSection.tsx
+    FeatureCard.tsx
+    FeaturesSection.tsx
+    PackageCard.tsx
+    PackagesSection.tsx
+    BookCard.tsx
+    BooksSection.tsx
+    AboutTeacher.tsx
+    CTASection.tsx
+    ThemeToggle.tsx
+    Modal.tsx
+  pages/
+    Home.tsx
+    Courses.tsx
+    Books.tsx
+    TopStudents.tsx
+    About.tsx
+    Outlets.tsx
+    Login.tsx
+    Register.tsx
+    Dashboard.tsx
+  data/
+    siteContent.ts
+    grades.ts
+    courses.ts
+    packages.ts
+    books.ts
+    students.ts
+  hooks/
+  styles/
+  App.tsx
+  main.tsx
+
+Adapt this structure to the existing project if one already exists. Do not destroy working functionality unnecessarily.
+
+Use TypeScript interfaces for all major content types.
+
+Keep components reusable and maintainable.
+
+# 18. RESPONSIVE DESIGN
+
+Desktop:
+
+- Spacious layout.
+- Maximum content width approximately 1200px.
+- Clean section spacing.
+- Elegant three- or four-column card grids.
+- Large typography.
+
+Tablet:
+
+- Two-column grids.
+- Adjusted navigation.
+- Balanced spacing.
+- No horizontal overflow.
+
+Mobile:
+
+- Collapsible navigation.
+- One-column hero layout.
+- Two-column grade cards where appropriate.
+- Single-column feature cards when needed.
+- Readable Arabic typography.
+- Properly sized buttons.
+- No overflowing text.
+- No horizontal scrolling.
+- Touch-friendly cards and controls.
+
+Test at:
+
+- 1920px.
+- 1440px.
+- 1366px.
+- 1024px.
+- 768px.
+- 390px.
+- 375px.
+
+# 19. SEO AND PERFORMANCE
+
+Implement:
+
+- Proper Arabic page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Semantic HTML.
+- Appropriate heading hierarchy.
+- Alt text for images.
+- Lazy loading for noncritical images.
+- Optimized image formats.
+- Responsive image sizing.
+- Fast initial rendering.
+- Proper RTL document direction.
+- Clean URLs.
+
+Homepage title:
+
+"الأستاذ أشرف هلال | مدرس اللغة الإنجليزية"
+
+Example meta description:
+
+"منصة الأستاذ أشرف هلال التعليمية لتعلم اللغة الإنجليزية ومتابعة الكورسات والمحتوى التعليمي بطريقة منظمة."
+
+Avoid unnecessary dependencies.
+
+Ensure good Lighthouse performance and accessibility.
+
+# 20. CONTENT AND ASSET MANAGEMENT
+
+Create a central configuration file containing:
+
+- Teacher name.
+- Teacher title.
+- Teacher biography.
+- Teacher photograph.
+- Logo.
+- Hero banner.
+- Contact information.
+- Social media URLs.
+- Grade categories.
+- Courses.
+- Packages.
+- Books.
+- Student achievements.
+- Platform features.
+- Physical sales locations.
+
+Use clear placeholder assets for missing images.
+
+Suggested asset locations:
+
+public/assets/teacher/
+public/assets/hero/
+public/assets/students/
+public/assets/books/
+public/assets/courses/
+public/assets/branding/
+
+Do not copy the original reference website's branding, photographs, logo, or distinctive artwork.
+
+Create original visual assets and use Ashraf Helal's actual photographs and materials when supplied.
+
+Do not fill gaps with invented personal achievements, testimonials, statistics, prices, qualifications, or contact information.
+
+The website should look finished and visually polished even while optional content is awaiting real assets.
+
+# 21. FINAL DESIGN QUALITY REQUIREMENTS
+
+I want special attention paid to the following:
+
+1. The homepage must feel like a cohesive educational platform, not a collection of unrelated sections.
+
+2. Every section must maintain the same visual identity.
+
+3. The typography must be excellent, particularly Arabic RTL typography.
+
+4. Cards must have consistent spacing, proportions, and alignment.
+
+5. The header and footer must look professionally designed.
+
+6. Use subtle shadows rather than heavy shadows.
+
+7. Use elegant rounded corners consistently.
+
+8. Gold should be an accent, not the dominant color.
+
+9. Dark sections must have sufficient text contrast.
+
+10. The website must not look like a default Tailwind or Bootstrap template.
+
+11. Every button must have a meaningful destination or action.
+
+12. Keep the homepage section order exactly as specified.
+
+13. The website should look particularly impressive at 1440px desktop width.
+
+14. All animations must be smooth without compromising usability.
+
+# 22. IMPLEMENTATION PROCESS
+
+Before writing code:
+
+1. Inspect the existing Replit project and its dependencies.
+2. Determine whether an application already exists.
+3. Reuse working infrastructure whenever possible.
+4. Plan the component architecture.
+5. Establish global design tokens and RTL configuration.
+
+Then implement the website.
+
+Do not stop after creating the homepage structure.
+
+Complete the visual design of all the main sections.
+
+Make sure all routes render correctly.
+
+Make sure responsive behavior works.
+
+Make sure interactive features actually function.
+
+Resolve console errors and broken imports.
+
+Run the application and test it at desktop and mobile widths.
+
+Finally, check:
+
+- Header alignment.
+- Hero proportions.
+- Grade-card spacing.
+- Achievements grid.
+- Features grid.
+- Package filtering.
+- Book filtering.
+- About section.
+- Footer alignment.
+- Mobile navigation.
+- Theme toggle.
+- Login and registration layouts.
+- Page navigation.
+- Scroll animations.
+
+# FINAL EXPECTATION
+
+The final website should look like a premium, established Egyptian educational platform for:
+
+**الأستاذ أشرف هلال – English Teacher**
+
+It should combine the recognizable structural quality of the supplied reference website with a more modern, polished, and distinctive visual identity.
+
+The reference site's section order and overall browsing experience are important. Do not randomly rearrange the homepage or remove any of the major sections.
+
+Prioritize excellent design execution, functional interactions, smooth animations, clean code, and responsive behavior.
+
+Build the actual working website, not just a design proposal or a static screenshot mockup.
+
+Take the time to make the entire experience feel cohesive and professionally finished.
